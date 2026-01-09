@@ -1,0 +1,85 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Xpensa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="app-container">
+
+    <header>
+      <div class="branding">
+        <img id="app-logo" src="./images/cropped_circle_image.png" alt="Xpensa Logo" />
+        <h1>Xpensa</h1>
+      </div>
+      <p class="subtitle">Track smarter,shine richer</p>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <p>Total Budget</p>
+        <h2>₹<span id="total-budget">0</span></h2>
+      </div>
+      <div class="card">
+        <p>Total Spent</p>
+        <h2>₹<span id="total-spent">0</span></h2>
+      </div>
+      <div class="card remaining">
+        <p>Remaining</p>
+        <h2>₹<span id="remaining-budget">0</span></h2>
+      </div>
+    </section>
+
+    <section class="forms">
+      <div class="card budget-form">
+        <h3>Set Budget</h3>
+        <input type="number" id="budget-input" placeholder="Enter monthly budget" />
+        <button id="set-budget-btn">Set</button>
+      </div>
+
+      <div class="card expense-form">
+        <h3>Add Expense</h3>
+        <input type="number" id="expense-amount" placeholder="Amount ₹" />
+        <input type="text" id="expense-desc" placeholder="Reason" />
+        <select id="expense-category">
+          <option value="">Pick Category</option>
+          <option value="Snacks">🍔 Food</option>
+          <option value="Bills">📱 Bills</option>
+          <option value="Travel">🚌 Travel</option>
+          <option value="Essentials">🧼 Essentials</option>
+          <option value="Health">💊 Health</option>
+          <option value="Fun">🎮 Fun</option>
+          <option value="Misc">📦 Misc</option>
+        </select>
+        <button id="add-expense-btn">Add Expense</button>
+      </div>
+    </section>
+
+    <section class="expenses-list card">
+      <h3>Recent Expenses</h3>
+      <ul id="expenses"></ul>
+    </section>
+
+    <footer>
+      <button id="reset-btn">Reset Vault</button>
+      <div class="tip-box">💡 Tip: Money disappears faster than messages… track it before it ghosts you.</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </div>
+
+  <div id="popup" class="popup hidden"></div>
+
+</body>
+</html> 
+
+
+
+
+  
